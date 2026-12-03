@@ -1,0 +1,3 @@
+The [versioned traceability matrix](https://github.com/kseniyabaranava/meeting-followup-review/blob/v0.1.1/docs/requirements.md#release-traceability-and-verification) lists the IDs, observable acceptance criteria, issues, pull requests and verification evidence. R-01–R-08 cover the portable skill, workflow and demonstration. R-09 covers deferred host and live connector checks.
+
+[Backlog](https://github.com/kseniyabaranava/meeting-followup-review/wiki/Backlog) · [Acceptance Record](https://github.com/kseniyabaranava/meeting-followup-review/wiki/Acceptance-Record) · [Deferred pilot issue](https://github.com/kseniyabaranava/meeting-followup-review/issues/10)
