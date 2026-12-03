@@ -1,3 +1,9 @@
+## How it works
+
+![UML activity diagram: the organizer supplies notes, the agent drafts and clarifies, and authorized tools apply only approved changes](https://raw.githubusercontent.com/kseniyabaranava/meeting-followup-review/1496a422533433334ae8f84c4bff5d34d1e9b767/docs/meeting-followup-activity-diagram.png)
+
+The connected branch shows the intended workflow when authorized integrations are available. The offline demo simulates those actions.
+
 ## Try the offline demo
 
 1. Open [v0.1.1](https://github.com/kseniyabaranava/meeting-followup-review/releases/tag/v0.1.1) and download **Source code (zip)**.
